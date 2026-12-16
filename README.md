@@ -8,7 +8,7 @@ Idea from TK, 16 December 2026. Status: idea and design notes, nothing built yet
 
 ## Introduction
 
-Democracy has been around for a long time. In ancient Greece, citizens gathered to have their say. Much has changed since then — yet in a digital and online world, our method of voting is still primitive.
+Democracy has been around for a long time. In ancient Greece, citizens gathered in person to debate public questions and have their say. Much has changed since then — yet in our digital and online world, our method of voting is still primitive.
 
 This is an idea for what voting could look like next.
 
@@ -22,6 +22,23 @@ Before anyone votes online, they prove who they are, read a fair brief, and sit 
 2. **Information brief — like an executive summary.** A short brief on the issue, with perspectives from both sides and concrete examples (e.g. gun control: a short summary from each side), so the voter can see the shape of the disagreement.
 3. **Socratic check — gentle, not a test.** A couple of simple, open questions that check the voter knows about the issue and the stakes involved. It should not be too hard, and it should feel like a conversation rather than a barrier. Its purpose is to know that votes are not bought — that the voter has actually sat with the issue.
 4. **Vote — blockchain-verified and private.** Blockchain technology verifies the votes without revealing who voted what: one person, one vote, counted once, with the individual vote kept private.
+
+## Flowchart
+
+```mermaid
+flowchart TD
+    A[Anyone in the community proposes an issue] --> B[Issue published with a structured question and fair briefs]
+    B --> C[Voter proves eligibility without linking identity to the ballot]
+    C --> D[Read briefs: multiple perspectives, evidence, and sources]
+    D --> E[Gentle reflection questions about the issue and its stakes]
+    E --> F[Cast a private vote]
+    F --> G{Voting still open?}
+    G -->|Yes: re-vote or vote on paper| F2[New ballot replaces the previous one]
+    F2 --> G
+    G -->|No| H[Separate ballot content from voter identity]
+    H --> I[Verified, auditable tally]
+    I --> J[Publish the result and audit trail]
+```
 
 ## Who can raise issues
 
