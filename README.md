@@ -1,5 +1,7 @@
 # Informed democracy
 
+**English** | [ไทย](README.th.md)
+
 Idea from TK, 16 December 2026. Status: idea and design notes, nothing built yet.
 
 > The concept below is the original idea, kept as written. For the critique, refined model, Estonia i-voting case study, and open decisions, see [docs/CRITIQUE-AND-REFINEMENT.md](docs/CRITIQUE-AND-REFINEMENT.md).

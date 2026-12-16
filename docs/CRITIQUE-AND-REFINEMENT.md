@@ -1,5 +1,7 @@
 # Critique and refinement
 
+**English** | [ไทย](CRITIQUE-AND-REFINEMENT.th.md)
+
 Working notes from 16 December 2026. The original README is preserved as the first expression of the idea; this document records what needs to change before anything is built.
 
 ## What is strong
