@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 640" role="img" aria-label="">
+  <defs>
+    <linearGradient id="shaft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b6a98f" />
+      <stop offset="0.18" stop-color="#e4dac5" />
+      <stop offset="0.45" stop-color="#d3c6ad" />
+      <stop offset="0.72" stop-color="#c4b69d" />
+      <stop offset="1" stop-color="#a99b82" />
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eee6d6" />
+      <stop offset="1" stop-color="#c7b9a0" />
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3d8c4" />
+      <stop offset="1" stop-color="#b7a98f" />
+    </linearGradient>
+  </defs>
+
+  <!-- abacus and capital -->
+  <rect x="18" y="18" width="124" height="17" rx="4" fill="url(#stone)" stroke="#8e8069" stroke-width="2.2" />
+  <rect x="25" y="35" width="110" height="14" rx="3" fill="#c9bca3" stroke="#8e8069" stroke-width="2.2" />
+
+  <!-- ionic volutes -->
+  <path d="M62 55 C38 52 29 72 33 85 C37 98 52 101 59 93 C64 87 62 78 55 77 C50 77 47 82 51 86"
+        fill="none" stroke="#8e8069" stroke-width="7" stroke-linecap="round" />
+  <path d="M98 55 C122 52 131 72 127 85 C123 98 108 101 101 93 C96 87 98 78 105 77 C110 77 113 82 109 86"
+        fill="none" stroke="#8e8069" stroke-width="7" stroke-linecap="round" />
+  <circle cx="55" cy="87" r="3.4" fill="#d9cfbb" stroke="#8e8069" stroke-width="1.6" />
+  <circle cx="105" cy="87" r="3.4" fill="#d9cfbb" stroke="#8e8069" stroke-width="1.6" />
+
+  <!-- echinus and necking -->
+  <path d="M49 57 Q80 49 111 57 L104 74 Q80 67 56 74 Z" fill="#d5c8af" stroke="#8e8069" stroke-width="2.2" />
+  <rect x="43" y="74" width="74" height="18" rx="3" fill="#c6b89e" stroke="#8e8069" stroke-width="2.2" />
+
+  <!-- fluted shaft -->
+  <path d="M44 92 H116 L130 552 H30 Z" fill="url(#shaft)" stroke="#8e8069" stroke-width="2.4" />
+  <g fill="none" stroke-linecap="round">
+    <path d="M53 98 L42 546" stroke="#9f927b" stroke-width="4" opacity="0.5" />
+    <path d="M56 98 L46 546" stroke="#f1e9d9" stroke-width="2" opacity="0.55" />
+    <path d="M64 98 L57 546" stroke="#9f927b" stroke-width="4" opacity="0.5" />
+    <path d="M67 98 L61 546" stroke="#f1e9d9" stroke-width="2" opacity="0.55" />
+    <path d="M75 98 L72 546" stroke="#9f927b" stroke-width="4" opacity="0.5" />
+    <path d="M78 98 L76 546" stroke="#f1e9d9" stroke-width="2" opacity="0.55" />
+    <path d="M86 98 L88 546" stroke="#9f927b" stroke-width="4" opacity="0.5" />
+    <path d="M89 98 L92 546" stroke="#f1e9d9" stroke-width="2" opacity="0.55" />
+    <path d="M97 98 L103 546" stroke="#9f927b" stroke-width="4" opacity="0.5" />
+    <path d="M100 98 L107 546" stroke="#f1e9d9" stroke-width="2" opacity="0.55" />
+    <path d="M108 98 L118 546" stroke="#9f927b" stroke-width="4" opacity="0.5" />
+    <path d="M111 98 L122 546" stroke="#f1e9d9" stroke-width="2" opacity="0.5" />
+  </g>
+
+  <!-- base -->
+  <rect x="27" y="552" width="106" height="17" rx="8.5" fill="url(#base)" stroke="#8e8069" stroke-width="2.2" />
+  <rect x="33" y="569" width="94" height="12" rx="3" fill="#b9ab91" stroke="#8e8069" stroke-width="2.2" />
+  <rect x="21" y="581" width="118" height="22" rx="4" fill="url(#stone)" stroke="#8e8069" stroke-width="2.2" />
+  <rect x="12" y="603" width="136" height="15" rx="4" fill="#c5b79d" stroke="#8e8069" stroke-width="2.2" />
+</svg>

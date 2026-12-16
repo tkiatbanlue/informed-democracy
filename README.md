@@ -2,9 +2,27 @@
 
 **English** | [ไทย](README.th.md)
 
-Idea from TK, 16 December 2026. Status: idea and design notes, nothing built yet.
+Idea from TK, 16 December 2026. Status: idea, design notes, and a trial MVP.
+
+> **Use your voice with confidence — don't let money or power lead the way.**
 
 > The concept below is the original idea, kept as written. For the critique, refined model, Estonia i-voting case study, and open decisions, see [docs/CRITIQUE-AND-REFINEMENT.md](docs/CRITIQUE-AND-REFINEMENT.md).
+
+## Trial MVP
+
+A no-dependency browser prototype lives in [`web/`](web/). It is a local trial of the full flow: proposing an issue, publishing multiple perspectives, adding public community notes, a gentle reflection step, casting a private vote, changing a vote while voting is open, counting only the latest ballot per voter, and checking a tamper-evident audit trail.
+
+Community notes are saved by the local server in `.data/notes.json`, so everyone using the same server sees them. Ballots and proposals remain browser-local in this trial.
+
+Run it locally:
+
+```bash
+npm start
+```
+
+Then open <http://localhost:4180>. Run the core tests with `npm test`.
+
+The MVP is a simulation: data stays in browser `localStorage`, identity is a local demo credential, and privacy and audit checks are conceptual demonstrations, not secure election cryptography. Seeded issues are fictional. Do not use it for real elections.
 
 ## Introduction
 

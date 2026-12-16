@@ -1,0 +1,11 @@
+{
+  "name": "informed-democracy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Trial MVP for the Informed Democracy concept",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
