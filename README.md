@@ -1,0 +1,26 @@
+# Informed democracy
+
+Idea from TK, 16 December 2026. Status: idea only, nothing built.
+
+## The idea in one line
+
+Before anyone votes online, they prove who they are, read a fair brief, and sit with a few questions — so a vote comes from understanding, not from someone else's wallet.
+
+## How it works
+
+1. **Identity — online KYC.** The voter is verified as a real citizen or participant before voting.
+2. **Information brief — like an executive summary.** A short brief on the issue, with perspectives from both sides and concrete examples (e.g. gun control: a short summary from each side), so the voter can see the shape of the disagreement.
+3. **Socratic check — gentle, not a test.** A couple of simple, open questions that check the voter knows about the issue and the stakes involved. It should not be too hard, and it should feel like a conversation rather than a barrier. Its purpose is to know that votes are not bought — that the voter has actually sat with the issue.
+4. **Vote — blockchain-verified and private.** Blockchain technology verifies the votes without revealing who voted what: one person, one vote, counted once, with the individual vote kept private.
+
+## Who can raise issues
+
+Issues to vote on are open for citizens or participants to propose — not only for an authority to set. Anyone in the community can surface an issue, and then everyone goes through the same process: brief, questions, private vote.
+
+## Scale
+
+From families up to international issues. The same care, the same brief, the same private verified vote — at the kitchen table, in a community, nationally, or globally.
+
+## What it protects
+
+Thoughtfulness at scale. The brief gives both perspectives, the Socratic check confirms the voter has taken in the issue and its stakes, and the blockchain quietly protects the integrity of the count without exposing the person.
