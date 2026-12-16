@@ -71,6 +71,8 @@ code {
 }
 
 .site-header {
+  position: relative;
+  z-index: 2;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -144,9 +146,36 @@ code {
 }
 
 .page-shell {
+  position: relative;
+  z-index: 1;
   max-width: 1180px;
   margin: 0 auto;
   padding: 2rem 1.5rem 4rem;
+}
+
+.columns-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.columns-backdrop img {
+  position: absolute;
+  top: 3.5rem;
+  height: min(94vh, 900px);
+  width: auto;
+  opacity: 0.13;
+  filter: saturate(0.85);
+}
+
+.columns-backdrop img:first-child {
+  left: max(-3.5rem, -3vw);
+}
+
+.columns-backdrop img:last-child {
+  right: max(-3.5rem, -3vw);
 }
 
 .hero {
@@ -1012,6 +1041,8 @@ textarea:focus-visible {
 }
 
 .site-footer {
+  position: relative;
+  z-index: 1;
   border-top: 1px solid var(--line);
   padding: 1.4rem 1.5rem 2rem;
   color: var(--muted);
@@ -1034,6 +1065,10 @@ textarea:focus-visible {
 }
 
 @media (max-width: 760px) {
+  .columns-backdrop {
+    display: none;
+  }
+
   .hero-with-columns {
     display: block;
     max-width: 840px;

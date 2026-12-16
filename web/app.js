@@ -1343,8 +1343,18 @@ async function render() {
   else content = renderPropose();
 
   document.documentElement.lang = state.locale === "th" ? "th" : "en";
+  const backdropColumns =
+    route.name === "home"
+      ? ""
+      : `
+        <div class="columns-backdrop" aria-hidden="true">
+          <img src="./column.svg" alt="" />
+          <img src="./column.svg" alt="" />
+        </div>
+      `;
   app.innerHTML = `
     ${renderHeader()}
+    ${backdropColumns}
     <main class="page-shell">${content}</main>
     ${renderFooter()}
   `;
